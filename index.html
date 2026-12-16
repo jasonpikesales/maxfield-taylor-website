@@ -631,7 +631,7 @@
         .hero-stage { position: relative; background: var(--cream); padding: 1.5rem 0; overflow: hidden; }
         .collage-row { display: flex; gap: 14px; width: max-content; margin-bottom: 14px; animation: collage-left 90s linear infinite; }
         .collage-row.reverse { animation-name: collage-right; }
-        .collage-row img { display: block; height: 240px; width: auto; object-fit: cover; }
+        .collage-row img { display: block; width: 280px; height: 280px; object-fit: cover; }
         .collage-row.tall img { height: 320px; }
         .collage-row.short img { height: 180px; }
         @keyframes collage-left { from { transform: translateX(0); } to { transform: translateX(-50%); } }
@@ -659,8 +659,8 @@
         .hero-center .hero-overlay-card h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
         .collage-row { margin-bottom: 14px; }
         .collage-row:last-child { margin-bottom: 0; margin-top: 14px; }
-        .collage-row img { height: 240px; }
-        @media (max-width: 760px) { .collage-row img { height: 170px; } .hero-center { padding: 2rem 1rem; } }
+        .collage-row img { width: 280px; height: 280px; object-fit: cover; flex: 0 0 auto; }
+        @media (max-width: 760px) { .collage-row img { width: 180px; height: 180px; } .hero-center { padding: 2rem 1rem; } }
         </style>
 </head>
 <body>
@@ -705,7 +705,7 @@
     <div id="home" class="section active">
         <!-- Hero collage -->
         <section class="hero-stage" aria-label="Featured work">
-            <div class="collage-row "><img src="/images/6.png" alt="" loading="lazy"><img src="/images/C3-CDA-FB-X0101.jpg" alt="" loading="lazy"><img src="/images/EO-COL-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/starry-000.jpg" alt="" loading="lazy"><img src="/images/67.png" alt="" loading="lazy"><img src="/images/RM10-101TX3_3.jpg" alt="" loading="lazy"><img src="/images/CK-FIL-CA-R0101.jpg" alt="" loading="lazy"><img src="/images/CK-NOC-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/6.png" alt="" loading="lazy"><img src="/images/C3-CDA-FB-X0101.jpg" alt="" loading="lazy"><img src="/images/EO-COL-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/starry-000.jpg" alt="" loading="lazy"><img src="/images/67.png" alt="" loading="lazy"><img src="/images/RM10-101TX3_3.jpg" alt="" loading="lazy"><img src="/images/CK-FIL-CA-R0101.jpg" alt="" loading="lazy"><img src="/images/CK-NOC-CM-R0101.jpg" alt="" loading="lazy"></div>
+            <div class="collage-row "><img decoding="async" src="/images/collage/6.jpg" alt=""><img decoding="async" src="/images/collage/C3-CDA-FB-X0101.jpg" alt=""><img decoding="async" src="/images/collage/EO-COL-CM-R0101.jpg" alt=""><img decoding="async" src="/images/collage/starry-000.jpg" alt=""><img decoding="async" src="/images/collage/67.jpg" alt=""><img decoding="async" src="/images/collage/RM10-101TX3_3.jpg" alt=""><img decoding="async" src="/images/collage/CK-FIL-CA-R0101.jpg" alt=""><img decoding="async" src="/images/collage/CK-NOC-CM-R0101.jpg" alt=""><img decoding="async" src="/images/collage/6.jpg" alt=""><img decoding="async" src="/images/collage/C3-CDA-FB-X0101.jpg" alt=""><img decoding="async" src="/images/collage/EO-COL-CM-R0101.jpg" alt=""><img decoding="async" src="/images/collage/starry-000.jpg" alt=""><img decoding="async" src="/images/collage/67.jpg" alt=""><img decoding="async" src="/images/collage/RM10-101TX3_3.jpg" alt=""><img decoding="async" src="/images/collage/CK-FIL-CA-R0101.jpg" alt=""><img decoding="async" src="/images/collage/CK-NOC-CM-R0101.jpg" alt=""></div>
             <div class="hero-center">
                 <div class="hero-overlay-card">
                     <h1>Curated Luxury</h1>
@@ -713,7 +713,7 @@
                     <button class="btn" onclick="goToPage('companies')">Explore Companies</button>
                 </div>
             </div>
-            <div class="collage-row reverse"><img src="/images/Yoyo.png" alt="" loading="lazy"><img src="/images/sicis_page-032.jpg" alt="" loading="lazy"><img src="/images/EO-SEE-MF-R0106.jpg" alt="" loading="lazy"><img src="/images/PS-PHO-BM-X0101.jpg" alt="" loading="lazy"><img src="/images/touch-000.jpg" alt="" loading="lazy"><img src="/images/sicis_page-033.jpg" alt="" loading="lazy"><img src="/images/Vertex_Table.png" alt="" loading="lazy"><img src="/images/starry-001.jpg" alt="" loading="lazy"><img src="/images/Yoyo.png" alt="" loading="lazy"><img src="/images/sicis_page-032.jpg" alt="" loading="lazy"><img src="/images/EO-SEE-MF-R0106.jpg" alt="" loading="lazy"><img src="/images/PS-PHO-BM-X0101.jpg" alt="" loading="lazy"><img src="/images/touch-000.jpg" alt="" loading="lazy"><img src="/images/sicis_page-033.jpg" alt="" loading="lazy"><img src="/images/Vertex_Table.png" alt="" loading="lazy"><img src="/images/starry-001.jpg" alt="" loading="lazy"></div>
+            <div class="collage-row reverse"><img decoding="async" src="/images/collage/Yoyo.jpg" alt=""><img decoding="async" src="/images/collage/EO-SEE-MF-R0106.jpg" alt=""><img decoding="async" src="/images/collage/PS-PHO-BM-X0101.jpg" alt=""><img decoding="async" src="/images/collage/touch-000.jpg" alt=""><img decoding="async" src="/images/collage/Vertex_Table.jpg" alt=""><img decoding="async" src="/images/collage/starry-001.jpg" alt=""><img decoding="async" src="/images/collage/Yoyo.jpg" alt=""><img decoding="async" src="/images/collage/EO-SEE-MF-R0106.jpg" alt=""><img decoding="async" src="/images/collage/PS-PHO-BM-X0101.jpg" alt=""><img decoding="async" src="/images/collage/touch-000.jpg" alt=""><img decoding="async" src="/images/collage/Vertex_Table.jpg" alt=""><img decoding="async" src="/images/collage/starry-001.jpg" alt=""></div>
         </section>
 
         <!-- About Preview -->
