@@ -651,6 +651,16 @@
             .collage-row.short img { height: 130px; }
             .hero-overlay-card { padding: 1.75rem 1.5rem; }
         }
+    
+        /* ---- Two-row collage with card between ---- */
+        .hero-stage { position: static; overflow: hidden; padding: 1.5rem 0; background: var(--cream); }
+        .hero-center { display: flex; justify-content: center; padding: 2.5rem 1.25rem; }
+        .hero-center .hero-overlay-card { pointer-events: auto; margin: 0; }
+        .hero-center .hero-overlay-card h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
+        .collage-row { margin-bottom: 14px; }
+        .collage-row:last-child { margin-bottom: 0; margin-top: 14px; }
+        .collage-row img { height: 240px; }
+        @media (max-width: 760px) { .collage-row img { height: 170px; } .hero-center { padding: 2rem 1rem; } }
         </style>
 </head>
 <body>
@@ -695,16 +705,15 @@
     <div id="home" class="section active">
         <!-- Hero collage -->
         <section class="hero-stage" aria-label="Featured work">
-            <div class="collage-row "><img src="/images/6.png" alt="" loading="lazy"><img src="/images/C3-CDA-FB-X0101.jpg" alt="" loading="lazy"><img src="/images/PikeLamp.png" alt="" loading="lazy"><img src="/images/EO-COL-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_046_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/sicis_page-030.jpg" alt="" loading="lazy"><img src="/images/starry-000.jpg" alt="" loading="lazy"><img src="/images/67.png" alt="" loading="lazy"><img src="/images/6.png" alt="" loading="lazy"><img src="/images/C3-CDA-FB-X0101.jpg" alt="" loading="lazy"><img src="/images/PikeLamp.png" alt="" loading="lazy"><img src="/images/EO-COL-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_046_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/sicis_page-030.jpg" alt="" loading="lazy"><img src="/images/starry-000.jpg" alt="" loading="lazy"><img src="/images/67.png" alt="" loading="lazy"></div>
-            <div class="collage-row reverse tall"><img src="/images/RM10-101TX3_3.jpg" alt="" loading="lazy"><img src="/images/CK-FIL-CA-R0101.jpg" alt="" loading="lazy"><img src="/images/1040-250-R-S-1_jpg.webp" alt="" loading="lazy"><img src="/images/Yoyo.png" alt="" loading="lazy"><img src="/images/sicis_page-032.jpg" alt="" loading="lazy"><img src="/images/CK-NOC-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/woodstock-1819-45-hero.jpg" alt="" loading="lazy"><img src="/images/EO-SEE-MF-R0106.jpg" alt="" loading="lazy"><img src="/images/RM10-101TX3_3.jpg" alt="" loading="lazy"><img src="/images/CK-FIL-CA-R0101.jpg" alt="" loading="lazy"><img src="/images/1040-250-R-S-1_jpg.webp" alt="" loading="lazy"><img src="/images/Yoyo.png" alt="" loading="lazy"><img src="/images/sicis_page-032.jpg" alt="" loading="lazy"><img src="/images/CK-NOC-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/woodstock-1819-45-hero.jpg" alt="" loading="lazy"><img src="/images/EO-SEE-MF-R0106.jpg" alt="" loading="lazy"></div>
-            <div class="collage-row short"><img src="/images/danville-1948-70-feature.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_049_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/PS-PHO-BM-X0101.jpg" alt="" loading="lazy"><img src="/images/touch-000.jpg" alt="" loading="lazy"><img src="/images/sicis_page-033.jpg" alt="" loading="lazy"><img src="/images/Vertex_Table.png" alt="" loading="lazy"><img src="/images/starry-001.jpg" alt="" loading="lazy"><img src="/images/danville-1948-70-feature.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_049_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/PS-PHO-BM-X0101.jpg" alt="" loading="lazy"><img src="/images/touch-000.jpg" alt="" loading="lazy"><img src="/images/sicis_page-033.jpg" alt="" loading="lazy"><img src="/images/Vertex_Table.png" alt="" loading="lazy"><img src="/images/starry-001.jpg" alt="" loading="lazy"></div>
-            <div class="hero-overlay">
+            <div class="collage-row "><img src="/images/6.png" alt="" loading="lazy"><img src="/images/C3-CDA-FB-X0101.jpg" alt="" loading="lazy"><img src="/images/EO-COL-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/starry-000.jpg" alt="" loading="lazy"><img src="/images/67.png" alt="" loading="lazy"><img src="/images/RM10-101TX3_3.jpg" alt="" loading="lazy"><img src="/images/CK-FIL-CA-R0101.jpg" alt="" loading="lazy"><img src="/images/CK-NOC-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/6.png" alt="" loading="lazy"><img src="/images/C3-CDA-FB-X0101.jpg" alt="" loading="lazy"><img src="/images/EO-COL-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/starry-000.jpg" alt="" loading="lazy"><img src="/images/67.png" alt="" loading="lazy"><img src="/images/RM10-101TX3_3.jpg" alt="" loading="lazy"><img src="/images/CK-FIL-CA-R0101.jpg" alt="" loading="lazy"><img src="/images/CK-NOC-CM-R0101.jpg" alt="" loading="lazy"></div>
+            <div class="hero-center">
                 <div class="hero-overlay-card">
                     <h1>Curated Luxury</h1>
                     <p>Bespoke furnishings, fine lighting, and artisanal home design for residential and hospitality markets</p>
-                    <button class="btn" onclick="goToPage('companies')">View Companies</button>
+                    <button class="btn" onclick="goToPage('companies')">Explore Companies</button>
                 </div>
             </div>
+            <div class="collage-row reverse"><img src="/images/Yoyo.png" alt="" loading="lazy"><img src="/images/sicis_page-032.jpg" alt="" loading="lazy"><img src="/images/EO-SEE-MF-R0106.jpg" alt="" loading="lazy"><img src="/images/PS-PHO-BM-X0101.jpg" alt="" loading="lazy"><img src="/images/touch-000.jpg" alt="" loading="lazy"><img src="/images/sicis_page-033.jpg" alt="" loading="lazy"><img src="/images/Vertex_Table.png" alt="" loading="lazy"><img src="/images/starry-001.jpg" alt="" loading="lazy"><img src="/images/Yoyo.png" alt="" loading="lazy"><img src="/images/sicis_page-032.jpg" alt="" loading="lazy"><img src="/images/EO-SEE-MF-R0106.jpg" alt="" loading="lazy"><img src="/images/PS-PHO-BM-X0101.jpg" alt="" loading="lazy"><img src="/images/touch-000.jpg" alt="" loading="lazy"><img src="/images/sicis_page-033.jpg" alt="" loading="lazy"><img src="/images/Vertex_Table.png" alt="" loading="lazy"><img src="/images/starry-001.jpg" alt="" loading="lazy"></div>
         </section>
 
         <!-- About Preview -->
@@ -714,7 +723,7 @@
                     <div class="about">
                         <h2>The Maxfield Legacy</h2>
                         <p>Three generations of furniture industry expertise. Beginning with G. Maxfield Taylor, a pioneering figure recognized by the National Wholesale Furniture Association as "Man of the Decade," the Maxfield name represents deep understanding of wholesale design partnerships.</p>
-                        <p>My father, William Pike, built on that foundation, rising from sales floor to partner to owner. Today, I'm reviving that heritage for a contemporary market—representing carefully selected lines of bespoke furnishings, sculptural lighting, and luxury finishes.</p>
+                        <p>My father, William Pike, built on that foundation, rising from sales floor to partner to owner. Today, I'm reviving that heritage for a contemporary market, representing carefully selected lines of bespoke furnishings, sculptural lighting, and luxury finishes.</p>
                         <p>This isn't about moving inventory. It's about understanding what designers actually need and connecting them with makers who deliver.</p>
                     </div>
                     <div class="image-placeholder"><img src="/images/starry-001.jpg" alt="Starry Night wood finish" style="width: 100%; height: 100%; object-fit: cover;"></div>
@@ -731,7 +740,7 @@
                 </div>
                 <div class="collections-grid">
                     <div class="collection-card" onclick="goToPage('line-adrianaHoyos')">
-                        <div class="collection-card-image"><img src="/images/6.png" alt="Adriana Hoyos" style="width: 100%; height: 100%; object-fit: cover;"></div>
+                        <div class="collection-card-image"><img src="/images/starry-000.jpg" alt="Adriana Hoyos" style="width: 100%; height: 100%; object-fit: cover;"></div>
                         <h3>Adriana Hoyos</h3>
                         <p>Bespoke Colombian Furniture</p>
                     </div>
@@ -804,7 +813,6 @@
     <!-- PRODUCT LINE PAGES -->
     <div id="line-adrianaHoyos" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>Adriana Hoyos</h1>
@@ -864,7 +872,6 @@
 
     <div id="about" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('home')">← Back</button>
             <div class="about-grid">
                 <div class="about">
                     <h2>The Maxfield Legacy</h2>
@@ -879,14 +886,13 @@
 
     <div id="companies" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('home')">← Back</button>
             <div class="collections-header">
                 <h2>Companies</h2>
                 <p>We represent the finest in bespoke and artisanal home furnishings, each line chosen for craftsmanship and distinctive voice.</p>
             </div>
             <div class="collections-grid">
                     <div class="collection-card" onclick="goToPage('line-adrianaHoyos')">
-                        <div class="collection-card-image"><img src="/images/6.png" alt="Adriana Hoyos" style="width: 100%; height: 100%; object-fit: cover;"></div>
+                        <div class="collection-card-image"><img src="/images/starry-000.jpg" alt="Adriana Hoyos" style="width: 100%; height: 100%; object-fit: cover;"></div>
                         <h3>Adriana Hoyos</h3>
                         <p>Bespoke Colombian Furniture</p>
                     </div>
@@ -936,7 +942,6 @@
 
     <div id="line-robertAbbey" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>Robert Abbey</h1>
@@ -992,7 +997,6 @@
 
     <div id="line-sicis" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>SICIS</h1>
@@ -1051,7 +1055,6 @@
 
     <div id="line-capelRugs" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>Capel Rugs</h1>
@@ -1098,7 +1101,6 @@
 
     <div id="line-jamesLostlen" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>James Lostlen</h1>
@@ -1156,7 +1158,6 @@
 
     <div id="line-level57" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>Level57 Art Studio</h1>
@@ -1216,7 +1217,6 @@
 
     <div id="line-oliverHome" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>Oliver Home</h1>
@@ -1273,7 +1273,6 @@
 
     <div id="line-novus" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>Novus Luxury Textiles</h1>
@@ -1320,7 +1319,6 @@
 
     <div id="line-lcm" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>Lodging Concepts Manufacturing</h1>
@@ -1368,7 +1366,6 @@
     <!-- CONTACT PAGE -->
     <div id="contact" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('home')">← Back</button>
         </div>
 
         <div class="section-dark">
@@ -1383,7 +1380,7 @@
             <div class="contact-content">
                 <div>
                     <h2>Let's Talk</h2>
-                    <p>Whether you're a designer looking to source distinctive furnishings, a hospitality buyer exploring curated solutions, or a brand interested in partnerships—we're here to help.</p>
+                    <p>Whether you're a designer looking to source distinctive furnishings, a hospitality buyer exploring curated solutions, or a brand interested in partnerships. We're here to help.</p>
                     
                     <div class="contact-item">
                         <div class="contact-item-label">Email</div>
@@ -1433,21 +1430,39 @@
     <script>
 function openMenu() { document.getElementById('menuOverlay').classList.add('open'); }
         function closeMenu() { document.getElementById('menuOverlay').classList.remove('open'); }
-        function goToPage(pageId) {
+        function showPage(pageId) {
             closeMenu();
-            // Hide all sections
-            const sections = document.querySelectorAll('.section');
-            sections.forEach(section => {
-                section.classList.remove('active');
-            });
-
-            // Show requested section
-            const targetSection = document.getElementById(pageId);
-            if (targetSection) {
-                targetSection.classList.add('active');
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            const target = document.getElementById(pageId);
+            if (target) {
+                target.classList.add('active');
                 window.scrollTo(0, 0);
             }
         }
+
+        function goToPage(pageId) {
+            if (!document.getElementById(pageId)) return;
+            showPage(pageId);
+            const current = history.state && history.state.page;
+            if (current !== pageId) {
+                history.pushState({ page: pageId }, '', '#' + pageId);
+            }
+        }
+
+        window.addEventListener('popstate', (e) => {
+            const id = (e.state && e.state.page) || location.hash.slice(1) || 'home';
+            showPage(id);
+        });
+
+        (function initRoute() {
+            const start = location.hash.slice(1);
+            if (start && document.getElementById(start)) {
+                showPage(start);
+                history.replaceState({ page: start }, '', '#' + start);
+            } else {
+                history.replaceState({ page: 'home' }, '', location.pathname);
+            }
+        })();
 
         function handleFormSubmit(event) {
             event.preventDefault();
