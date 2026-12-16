@@ -616,6 +616,17 @@
         .menu-overlay button { background: none; border: 0; font-family: Georgia, serif; font-size: 1.8rem; letter-spacing: 0.08em; color: var(--dark-brown); cursor: pointer; }
         .menu-overlay .menu-close { position: absolute; top: 18px; right: 2rem; font-family: inherit; font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; font-size: 0.78rem; }
 
+
+        /* ---- Companies dropdown ---- */
+        .site-menu li { position: relative; }
+        .submenu { display: none; position: absolute; top: 100%; right: -1rem; min-width: 340px; list-style: none; background: var(--cream); border: 1px solid var(--warm-gray); padding: 0.75rem 0; box-shadow: 0 12px 30px rgba(107,93,84,0.15); z-index: 150; }
+        .has-dropdown:hover .submenu, .has-dropdown:focus-within .submenu { display: block; }
+        .submenu button { display: block; width: 100%; text-align: left; padding: 0.55rem 1.25rem; white-space: nowrap; font-size: 0.7rem; letter-spacing: 0.16em; }
+        .submenu button:hover { background: var(--warm-gray); border-bottom-color: transparent; }
+        .overlay-sub { display: flex; flex-direction: column; align-items: center; gap: 0.6rem; margin-top: -0.5rem; }
+        .menu-overlay .overlay-sub button.sub { font-size: 1.1rem; font-family: inherit; letter-spacing: 0.04em; color: var(--stone); }
+        .menu-overlay { overflow-y: auto; padding: 4rem 1rem; }
+    
         /* ---- Home collage ---- */
         .hero-stage { position: relative; background: var(--cream); padding: 1.5rem 0; overflow: hidden; }
         .collage-row { display: flex; gap: 14px; width: max-content; margin-bottom: 14px; animation: collage-left 90s linear infinite; }
@@ -658,7 +669,13 @@
             <ul class="site-menu">
                 <li><button onclick="goToPage('home')">Home</button></li>
                 <li><button onclick="goToPage('about')">About</button></li>
-                <li><button onclick="goToPage('collections')">Collections</button></li>
+                <li class="has-dropdown">
+                    <button class="dropdown-trigger" onclick="goToPage('companies')" aria-haspopup="true">Companies</button>
+                    <ul class="submenu">
+                        <li><button onclick="goToPage('companies')">All Companies</button></li>
+                        <li><button onclick="goToPage('line-adrianaHoyos')">Adriana Hoyos</button></li><li><button onclick="goToPage('line-capelRugs')">Capel Rugs</button></li><li><button onclick="goToPage('line-jamesLostlen')">James Lostlen</button></li><li><button onclick="goToPage('line-lcm')">Lodging Concepts Manufacturing</button></li><li><button onclick="goToPage('line-level57')">Level57 Art Studio</button></li><li><button onclick="goToPage('line-novus')">Novus Luxury Textiles</button></li><li><button onclick="goToPage('line-oliverHome')">Oliver Home</button></li><li><button onclick="goToPage('line-robertAbbey')">Robert Abbey</button></li><li><button onclick="goToPage('line-sicis')">SICIS</button></li>
+                    </ul>
+                </li>
                 <li><button onclick="goToPage('contact')">Contact</button></li>
             </ul>
             <button class="menu-toggle" onclick="openMenu()" aria-label="Open menu">Menu</button>
@@ -669,7 +686,8 @@
         <button class="menu-close" onclick="closeMenu()">Close</button>
         <button onclick="goToPage('home')">Home</button>
         <button onclick="goToPage('about')">About</button>
-        <button onclick="goToPage('collections')">Collections</button>
+        <button onclick="goToPage('companies')">Companies</button>
+        <div class="overlay-sub"><button class="sub" onclick="goToPage('line-adrianaHoyos')">Adriana Hoyos</button><button class="sub" onclick="goToPage('line-capelRugs')">Capel Rugs</button><button class="sub" onclick="goToPage('line-jamesLostlen')">James Lostlen</button><button class="sub" onclick="goToPage('line-lcm')">Lodging Concepts Manufacturing</button><button class="sub" onclick="goToPage('line-level57')">Level57 Art Studio</button><button class="sub" onclick="goToPage('line-novus')">Novus Luxury Textiles</button><button class="sub" onclick="goToPage('line-oliverHome')">Oliver Home</button><button class="sub" onclick="goToPage('line-robertAbbey')">Robert Abbey</button><button class="sub" onclick="goToPage('line-sicis')">SICIS</button></div>
         <button onclick="goToPage('contact')">Contact</button>
     </div>
 
@@ -677,14 +695,14 @@
     <div id="home" class="section active">
         <!-- Hero collage -->
         <section class="hero-stage" aria-label="Featured work">
-            <div class="collage-row "><img src="/images/6.png" alt="" loading="lazy"><img src="/images/C3-CDA-FB-X0101.jpg" alt="" loading="lazy"><img src="/images/PikeLamp.png" alt="" loading="lazy"><img src="/images/EO-COL-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_046_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/sicis_page-030.jpg" alt="" loading="lazy"><img src="/images/leone_page-03.jpg" alt="" loading="lazy"><img src="/images/starry-000.jpg" alt="" loading="lazy"><img src="/images/67.png" alt="" loading="lazy"><img src="/images/6.png" alt="" loading="lazy"><img src="/images/C3-CDA-FB-X0101.jpg" alt="" loading="lazy"><img src="/images/PikeLamp.png" alt="" loading="lazy"><img src="/images/EO-COL-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_046_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/sicis_page-030.jpg" alt="" loading="lazy"><img src="/images/leone_page-03.jpg" alt="" loading="lazy"><img src="/images/starry-000.jpg" alt="" loading="lazy"><img src="/images/67.png" alt="" loading="lazy"></div>
-            <div class="collage-row reverse tall"><img src="/images/RM10-101TX3_3.jpg" alt="" loading="lazy"><img src="/images/CK-FIL-CA-R0101.jpg" alt="" loading="lazy"><img src="/images/1040-250-R-S-1_jpg.webp" alt="" loading="lazy"><img src="/images/Yoyo.png" alt="" loading="lazy"><img src="/images/sicis_page-032.jpg" alt="" loading="lazy"><img src="/images/CK-NOC-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/woodstock-1819-45-hero.jpg" alt="" loading="lazy"><img src="/images/leone_touch-25.jpg" alt="" loading="lazy"><img src="/images/EO-SEE-MF-R0106.jpg" alt="" loading="lazy"><img src="/images/RM10-101TX3_3.jpg" alt="" loading="lazy"><img src="/images/CK-FIL-CA-R0101.jpg" alt="" loading="lazy"><img src="/images/1040-250-R-S-1_jpg.webp" alt="" loading="lazy"><img src="/images/Yoyo.png" alt="" loading="lazy"><img src="/images/sicis_page-032.jpg" alt="" loading="lazy"><img src="/images/CK-NOC-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/woodstock-1819-45-hero.jpg" alt="" loading="lazy"><img src="/images/leone_touch-25.jpg" alt="" loading="lazy"><img src="/images/EO-SEE-MF-R0106.jpg" alt="" loading="lazy"></div>
-            <div class="collage-row short"><img src="/images/danville-1948-70-feature.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_049_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/PS-PHO-BM-X0101.jpg" alt="" loading="lazy"><img src="/images/touch-000.jpg" alt="" loading="lazy"><img src="/images/sicis_page-033.jpg" alt="" loading="lazy"><img src="/images/Vertex_Table.png" alt="" loading="lazy"><img src="/images/leone_starry-22.jpg" alt="" loading="lazy"><img src="/images/starry-001.jpg" alt="" loading="lazy"><img src="/images/leone_page-05.jpg" alt="" loading="lazy"><img src="/images/danville-1948-70-feature.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_049_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/PS-PHO-BM-X0101.jpg" alt="" loading="lazy"><img src="/images/touch-000.jpg" alt="" loading="lazy"><img src="/images/sicis_page-033.jpg" alt="" loading="lazy"><img src="/images/Vertex_Table.png" alt="" loading="lazy"><img src="/images/leone_starry-22.jpg" alt="" loading="lazy"><img src="/images/starry-001.jpg" alt="" loading="lazy"><img src="/images/leone_page-05.jpg" alt="" loading="lazy"></div>
+            <div class="collage-row "><img src="/images/6.png" alt="" loading="lazy"><img src="/images/C3-CDA-FB-X0101.jpg" alt="" loading="lazy"><img src="/images/PikeLamp.png" alt="" loading="lazy"><img src="/images/EO-COL-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_046_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/sicis_page-030.jpg" alt="" loading="lazy"><img src="/images/starry-000.jpg" alt="" loading="lazy"><img src="/images/67.png" alt="" loading="lazy"><img src="/images/6.png" alt="" loading="lazy"><img src="/images/C3-CDA-FB-X0101.jpg" alt="" loading="lazy"><img src="/images/PikeLamp.png" alt="" loading="lazy"><img src="/images/EO-COL-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_046_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/sicis_page-030.jpg" alt="" loading="lazy"><img src="/images/starry-000.jpg" alt="" loading="lazy"><img src="/images/67.png" alt="" loading="lazy"></div>
+            <div class="collage-row reverse tall"><img src="/images/RM10-101TX3_3.jpg" alt="" loading="lazy"><img src="/images/CK-FIL-CA-R0101.jpg" alt="" loading="lazy"><img src="/images/1040-250-R-S-1_jpg.webp" alt="" loading="lazy"><img src="/images/Yoyo.png" alt="" loading="lazy"><img src="/images/sicis_page-032.jpg" alt="" loading="lazy"><img src="/images/CK-NOC-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/woodstock-1819-45-hero.jpg" alt="" loading="lazy"><img src="/images/EO-SEE-MF-R0106.jpg" alt="" loading="lazy"><img src="/images/RM10-101TX3_3.jpg" alt="" loading="lazy"><img src="/images/CK-FIL-CA-R0101.jpg" alt="" loading="lazy"><img src="/images/1040-250-R-S-1_jpg.webp" alt="" loading="lazy"><img src="/images/Yoyo.png" alt="" loading="lazy"><img src="/images/sicis_page-032.jpg" alt="" loading="lazy"><img src="/images/CK-NOC-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/woodstock-1819-45-hero.jpg" alt="" loading="lazy"><img src="/images/EO-SEE-MF-R0106.jpg" alt="" loading="lazy"></div>
+            <div class="collage-row short"><img src="/images/danville-1948-70-feature.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_049_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/PS-PHO-BM-X0101.jpg" alt="" loading="lazy"><img src="/images/touch-000.jpg" alt="" loading="lazy"><img src="/images/sicis_page-033.jpg" alt="" loading="lazy"><img src="/images/Vertex_Table.png" alt="" loading="lazy"><img src="/images/starry-001.jpg" alt="" loading="lazy"><img src="/images/danville-1948-70-feature.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_049_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/PS-PHO-BM-X0101.jpg" alt="" loading="lazy"><img src="/images/touch-000.jpg" alt="" loading="lazy"><img src="/images/sicis_page-033.jpg" alt="" loading="lazy"><img src="/images/Vertex_Table.png" alt="" loading="lazy"><img src="/images/starry-001.jpg" alt="" loading="lazy"></div>
             <div class="hero-overlay">
                 <div class="hero-overlay-card">
                     <h1>Curated Luxury</h1>
                     <p>Bespoke furnishings, fine lighting, and artisanal home design for residential and hospitality markets</p>
-                    <button class="btn" onclick="goToPage('collections')">Explore Collections</button>
+                    <button class="btn" onclick="goToPage('companies')">View Companies</button>
                 </div>
             </div>
         </section>
@@ -708,7 +726,7 @@
         <div class="section-full">
             <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
                 <div class="collections-header">
-                    <h2>Curated Collections</h2>
+                    <h2>Our Companies</h2>
                     <p>We represent the finest in bespoke and artisanal home furnishings, each line chosen for craftsmanship and distinctive voice.</p>
                 </div>
                 <div class="collections-grid">
@@ -786,7 +804,7 @@
     <!-- PRODUCT LINE PAGES -->
     <div id="line-adrianaHoyos" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('collections')">← Back to Collections</button>
+            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>Adriana Hoyos</h1>
@@ -859,11 +877,11 @@
         </div>
     </div>
 
-    <div id="collections" class="section">
+    <div id="companies" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
             <button class="back-button" onclick="goToPage('home')">← Back</button>
             <div class="collections-header">
-                <h2>Collections</h2>
+                <h2>Companies</h2>
                 <p>We represent the finest in bespoke and artisanal home furnishings, each line chosen for craftsmanship and distinctive voice.</p>
             </div>
             <div class="collections-grid">
@@ -918,7 +936,7 @@
 
     <div id="line-robertAbbey" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('collections')">← Back to Collections</button>
+            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>Robert Abbey</h1>
@@ -974,7 +992,7 @@
 
     <div id="line-sicis" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('collections')">← Back to Collections</button>
+            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>SICIS</h1>
@@ -1033,7 +1051,7 @@
 
     <div id="line-capelRugs" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('collections')">← Back to Collections</button>
+            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>Capel Rugs</h1>
@@ -1080,7 +1098,7 @@
 
     <div id="line-jamesLostlen" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('collections')">← Back to Collections</button>
+            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>James Lostlen</h1>
@@ -1138,7 +1156,7 @@
 
     <div id="line-level57" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('collections')">← Back to Collections</button>
+            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>Level57 Art Studio</h1>
@@ -1198,7 +1216,7 @@
 
     <div id="line-oliverHome" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('collections')">← Back to Collections</button>
+            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>Oliver Home</h1>
@@ -1255,7 +1273,7 @@
 
     <div id="line-novus" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('collections')">← Back to Collections</button>
+            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>Novus Luxury Textiles</h1>
@@ -1302,7 +1320,7 @@
 
     <div id="line-lcm" class="section">
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
-            <button class="back-button" onclick="goToPage('collections')">← Back to Collections</button>
+            <button class="back-button" onclick="goToPage('companies')">← Back to Companies</button>
             <div class="product-line-hero">
                 <div>
                     <h1>Lodging Concepts Manufacturing</h1>
