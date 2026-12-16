@@ -665,6 +665,14 @@
         /* ---- Clickable collage tiles ---- */
         .collage-row img[role="link"] { cursor: pointer; transition: opacity 0.3s ease; }
         .collage-row img[role="link"]:hover, .collage-row img[role="link"]:focus-visible { opacity: 0.85; outline: 2px solid var(--taupe); outline-offset: 2px; }
+    
+        /* ---- Rug grid with lifestyle/silo hover swap ---- */
+        .rug-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.75rem 1.25rem; }
+        .rug-card { text-decoration: none; color: var(--dark-brown); display: block; }
+        .rug-card-img { aspect-ratio: 4 / 5; overflow: hidden; background: var(--warm-gray); }
+        .rug-card-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity 0.35s ease; }
+        .rug-card-title { margin-top: 0.6rem; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; }
+        .rug-card:hover .rug-card-title { text-decoration: underline; }
         </style>
 </head>
 <body>
@@ -1108,6 +1116,209 @@
             </div>
         </div>
 
+        <div class="section-full">
+            <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
+                <div class="gallery-header">
+                    <h2>New Introductions</h2>
+                    <p style="color: var(--stone); font-weight: 300;">Hover a rug to see it on its own. Select a rug to see it on Capel's site.</p>
+                </div>
+                <div class="rug-grid">
+                <a class="rug-card" href="https://capelrugswholesale.com/products/allure-mirage" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/allure-mirage-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/allure-mirage-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/allure-mirage-lifestyle.jpg" alt="Allure Mirage rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Allure Mirage</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/allure-ocean" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/allure-ocean-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/allure-ocean-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/allure-ocean-lifestyle.jpg" alt="Allure Ocean rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Allure Ocean</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/antissa-aqua" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/antissa-aqua-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/antissa-aqua-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/antissa-aqua-lifestyle.jpg" alt="Antissa Aqua rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Antissa Aqua</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/atlas-baltic-sea" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/atlas-baltic-sea-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/atlas-baltic-sea-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/atlas-baltic-sea-lifestyle.jpg" alt="Atlas Baltic Sea rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Atlas Baltic Sea</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/atlas-bordeaux" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/atlas-bordeaux-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/atlas-bordeaux-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/atlas-bordeaux-lifestyle.jpg" alt="Atlas Bordeaux rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Atlas Bordeaux</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/atlas-coco" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/atlas-coco-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/atlas-coco-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/atlas-coco-lifestyle.jpg" alt="Atlas Coco rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Atlas Coco</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/atlas-terra-cotta" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/atlas-terra-cotta-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/atlas-terra-cotta-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/atlas-terra-cotta-lifestyle.jpg" alt="Atlas Terra Cotta rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Atlas Terra Cotta</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/beachwood-green-multi" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/beachwood-green-multi-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/beachwood-green-multi-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/beachwood-green-multi-lifestyle.jpg" alt="Beachwood Green Multi rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Beachwood Green Multi</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/beachwood-linen-multi" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/beachwood-linen-multi-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/beachwood-linen-multi-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/beachwood-linen-multi-lifestyle.jpg" alt="Beachwood Linen Multi rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Beachwood Linen Multi</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/beachwood-med-blue-multi" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/beachwood-med-blue-multi-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/beachwood-med-blue-multi-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/beachwood-med-blue-multi-lifestyle.jpg" alt="Beachwood Med. Blue Multi rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Beachwood Med. Blue Multi</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/beachwood-navy-multi" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/beachwood-navy-multi-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/beachwood-navy-multi-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/beachwood-navy-multi-lifestyle.jpg" alt="Beachwood Navy Multi rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Beachwood Navy Multi</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/beachwood-vanilla-multi" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/beachwood-vanilla-multi-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/beachwood-vanilla-multi-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/beachwood-vanilla-multi-lifestyle.jpg" alt="Beachwood Vanilla Multi rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Beachwood Vanilla Multi</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/charise-baku-midnight" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/charise-baku-midnight-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/charise-baku-midnight-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/charise-baku-midnight-lifestyle.jpg" alt="Charise-Baku Midnight rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Charise-Baku Midnight</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/charise-isparta-ink" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/charise-isparta-ink-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/charise-isparta-ink-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/charise-isparta-ink-lifestyle.jpg" alt="Charise-Isparta Ink rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Charise-Isparta Ink</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/chatham-federal-blue" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/chatham-federal-blue-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/chatham-federal-blue-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/chatham-federal-blue-lifestyle.jpg" alt="Chatham Federal Blue rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Chatham Federal Blue</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/chatham-light-grey" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/chatham-light-grey-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/chatham-light-grey-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/chatham-light-grey-lifestyle.jpg" alt="Chatham Light Grey rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Chatham Light Grey</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/chatham-natural" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/chatham-natural-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/chatham-natural-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/chatham-natural-lifestyle.jpg" alt="Chatham Natural rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Chatham Natural</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/chatham-navy" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/chatham-navy-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/chatham-navy-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/chatham-navy-lifestyle.jpg" alt="Chatham Navy rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Chatham Navy</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/chatham-palm" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/chatham-palm-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/chatham-palm-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/chatham-palm-lifestyle.jpg" alt="Chatham Palm rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Chatham Palm</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/chatham-slate" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/chatham-slate-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/chatham-slate-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/chatham-slate-lifestyle.jpg" alt="Chatham Slate rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Chatham Slate</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/chatham-teal" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/chatham-teal-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/chatham-teal-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/chatham-teal-lifestyle.jpg" alt="Chatham Teal rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Chatham Teal</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/eluru-indigo" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/eluru-indigo-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/eluru-indigo-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/eluru-indigo-lifestyle.jpg" alt="Eluru Indigo rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Eluru Indigo</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/eluru-mushroom" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/eluru-mushroom-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/eluru-mushroom-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/eluru-mushroom-lifestyle.jpg" alt="Eluru Mushroom rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Eluru Mushroom</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/eluru-paprika" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/eluru-paprika-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/eluru-paprika-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/eluru-paprika-lifestyle.jpg" alt="Eluru Paprika rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Eluru Paprika</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/eluru-sage" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/eluru-sage-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/eluru-sage-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/eluru-sage-lifestyle.jpg" alt="Eluru Sage rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Eluru Sage</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/henley-deep-cyan" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/henley-deep-cyan-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/henley-deep-cyan-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/henley-deep-cyan-lifestyle.jpg" alt="Henley Deep Cyan rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Henley Deep Cyan</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/henley-raw-umber" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/henley-raw-umber-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/henley-raw-umber-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/henley-raw-umber-lifestyle.jpg" alt="Henley Raw Umber rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Henley Raw Umber</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/montpelier-ivoire" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/montpelier-ivoire-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/montpelier-ivoire-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/montpelier-ivoire-lifestyle.jpg" alt="Montpelier Ivoire rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Montpelier Ivoire</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/montpelier-noir" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/montpelier-noir-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/montpelier-noir-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/montpelier-noir-lifestyle.jpg" alt="Montpelier Noir rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Montpelier Noir</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/scandi-cornflower" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/scandi-cornflower-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/scandi-cornflower-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/scandi-cornflower-lifestyle.jpg" alt="Scandi Cornflower rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Scandi Cornflower</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/scandi-neutral" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/scandi-neutral-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/scandi-neutral-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/scandi-neutral-lifestyle.jpg" alt="Scandi Neutral rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Scandi Neutral</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/scandi-teal" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/scandi-teal-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/scandi-teal-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/scandi-teal-lifestyle.jpg" alt="Scandi Teal rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Scandi Teal</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/scandi-terra-cotta" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/scandi-terra-cotta-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/scandi-terra-cotta-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/scandi-terra-cotta-lifestyle.jpg" alt="Scandi Terra Cotta rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Scandi Terra Cotta</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/shoreline-khaki" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/shoreline-khaki-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/shoreline-khaki-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/shoreline-khaki-lifestyle.jpg" alt="Shoreline Khaki rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Shoreline Khaki</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/tantu-carbon" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/tantu-carbon-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/tantu-carbon-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/tantu-carbon-lifestyle.jpg" alt="Tantu Carbon rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Tantu Carbon</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/tantu-ivory-camel" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/tantu-ivory-camel-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/tantu-ivory-camel-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/tantu-ivory-camel-lifestyle.jpg" alt="Tantu Ivory/Camel rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Tantu Ivory/Camel</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/tantu-onyx-sand" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/tantu-onyx-sand-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/tantu-onyx-sand-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/tantu-onyx-sand-lifestyle.jpg" alt="Tantu Onyx/Sand rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Tantu Onyx/Sand</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/tantu-reed" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/tantu-reed-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/tantu-reed-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/tantu-reed-lifestyle.jpg" alt="Tantu Reed rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Tantu Reed</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/tantu-thatch" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/tantu-thatch-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/tantu-thatch-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/tantu-thatch-lifestyle.jpg" alt="Tantu Thatch rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Tantu Thatch</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/timber-haven-berry-multi" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/timber-haven-berry-multi-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/timber-haven-berry-multi-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/timber-haven-berry-multi-lifestyle.jpg" alt="Timber Haven Berry Multi rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Timber Haven Berry Multi</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/timber-haven-dark-blue-multi" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/timber-haven-dark-blue-multi-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/timber-haven-dark-blue-multi-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/timber-haven-dark-blue-multi-lifestyle.jpg" alt="Timber Haven Dark Blue Multi rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Timber Haven Dark Blue Multi</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/timber-haven-light-grey-multi" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/timber-haven-light-grey-multi-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/timber-haven-light-grey-multi-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/timber-haven-light-grey-multi-lifestyle.jpg" alt="Timber Haven Light Grey Multi rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Timber Haven Light Grey Multi</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/timber-haven-oatmeal-multi" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/timber-haven-oatmeal-multi-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/timber-haven-oatmeal-multi-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/timber-haven-oatmeal-multi-lifestyle.jpg" alt="Timber Haven Oatmeal Multi rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Timber Haven Oatmeal Multi</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/timber-haven-olive-multi" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/timber-haven-olive-multi-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/timber-haven-olive-multi-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/timber-haven-olive-multi-lifestyle.jpg" alt="Timber Haven Olive Multi rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Timber Haven Olive Multi</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/zaria-adobe" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/zaria-adobe-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/zaria-adobe-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/zaria-adobe-lifestyle.jpg" alt="Zaria Adobe rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Zaria Adobe</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/zaria-lily" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/zaria-lily-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/zaria-lily-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/zaria-lily-lifestyle.jpg" alt="Zaria Lily rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Zaria Lily</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/zaria-mint" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/zaria-mint-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/zaria-mint-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/zaria-mint-lifestyle.jpg" alt="Zaria Mint rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Zaria Mint</p>
+                </a>
+                <a class="rug-card" href="https://capelrugswholesale.com/products/zaria-water" target="_blank" rel="noopener">
+                    <div class="rug-card-img"><img src="/images/capel-rugs/new-introductions/zaria-water-lifestyle.jpg" data-silo="/images/capel-rugs/new-introductions/zaria-water-silo.jpg" data-lifestyle="/images/capel-rugs/new-introductions/zaria-water-lifestyle.jpg" alt="Zaria Water rug in a room" loading="lazy"></div>
+                    <p class="rug-card-title">Zaria Water</p>
+                </a>
+                </div>
+            </div>
+        </div>
+
         <div style="max-width: 1400px; margin: 0 auto; padding: 3rem 2rem;">
             <div style="text-align: center;">
                 <h2 style="font-size: 2rem; margin-bottom: 1rem;">Interested in Capel Rugs?</h2>
@@ -1448,6 +1659,15 @@
     <script>
 function openMenu() { document.getElementById('menuOverlay').classList.add('open'); }
         function closeMenu() { document.getElementById('menuOverlay').classList.remove('open'); }
+
+        (function rugHoverSwap() {
+            document.querySelectorAll('.rug-card img[data-silo]').forEach(img => {
+                const silo = new Image(); silo.src = img.dataset.silo;
+                img.addEventListener('mouseenter', () => { img.src = img.dataset.silo; });
+                img.addEventListener('mouseleave', () => { img.src = img.dataset.lifestyle; });
+            });
+        })();
+
         function showPage(pageId) {
             closeMenu();
             document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
