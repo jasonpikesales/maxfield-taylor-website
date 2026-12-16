@@ -601,33 +601,93 @@
                 grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
             }
         }
-    </style>
+
+        /* ---- Header & menu ---- */
+        .site-header { position: sticky; top: 0; z-index: 100; background: rgba(251,249,245,0.97); border-bottom: 1px solid var(--warm-gray); }
+        .site-header-inner { max-width: 1400px; margin: 0 auto; padding: 12px 2rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+        .site-logo { background: none; border: 0; cursor: pointer; color: var(--dark-brown); display: flex; align-items: center; padding: 0; }
+        .site-logo svg { height: 54px; width: auto; display: block; }
+        .site-menu { display: flex; gap: 2.25rem; list-style: none; }
+        .site-menu button, .menu-toggle { background: none; border: 0; font: inherit; font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--dark-brown); cursor: pointer; padding: 0.4rem 0; border-bottom: 1px solid transparent; }
+        .site-menu button:hover { border-bottom-color: var(--taupe); }
+        .menu-toggle { display: none; }
+        .menu-overlay { position: fixed; inset: 0; background: var(--cream); z-index: 200; display: none; flex-direction: column; align-items: center; justify-content: center; gap: 1.75rem; }
+        .menu-overlay.open { display: flex; }
+        .menu-overlay button { background: none; border: 0; font-family: Georgia, serif; font-size: 1.8rem; letter-spacing: 0.08em; color: var(--dark-brown); cursor: pointer; }
+        .menu-overlay .menu-close { position: absolute; top: 18px; right: 2rem; font-family: inherit; font-size: 0.78rem; letter-spacing: 0.2em; text-transform: uppercase; font-size: 0.78rem; }
+
+        /* ---- Home collage ---- */
+        .hero-stage { position: relative; background: var(--cream); padding: 1.5rem 0; overflow: hidden; }
+        .collage-row { display: flex; gap: 14px; width: max-content; margin-bottom: 14px; animation: collage-left 90s linear infinite; }
+        .collage-row.reverse { animation-name: collage-right; }
+        .collage-row img { display: block; height: 240px; width: auto; object-fit: cover; }
+        .collage-row.tall img { height: 320px; }
+        .collage-row.short img { height: 180px; }
+        @keyframes collage-left { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+        @keyframes collage-right { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+        .hero-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+        .hero-overlay-card { pointer-events: auto; background: rgba(251,249,245,0.94); padding: 2.5rem 3rem; text-align: center; max-width: 560px; margin: 1rem; box-shadow: 0 10px 40px rgba(107,93,84,0.18); }
+        .hero-overlay-card h1 { font-family: Georgia, serif; font-weight: 300; font-size: clamp(2.2rem, 5vw, 3.6rem); letter-spacing: 0.04em; color: var(--dark-brown); margin-bottom: 0.75rem; }
+        .hero-overlay-card p { color: var(--stone); font-weight: 300; margin-bottom: 1.5rem; }
+        @media (prefers-reduced-motion: reduce) { .collage-row { animation: none; } }
+        @media (max-width: 760px) {
+            .site-menu { display: none; }
+            .menu-toggle { display: block; }
+            .site-logo svg { height: 44px; }
+            .site-header-inner { padding: 10px 1.25rem; }
+            .collage-row img { height: 170px; }
+            .collage-row.tall img { height: 220px; }
+            .collage-row.short img { height: 130px; }
+            .hero-overlay-card { padding: 1.75rem 1.5rem; }
+        }
+        </style>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav>
-        <div class="nav-container">
-            <div class="logo" onclick="goToPage('home')">MAXFIELD TAYLOR</div>
-            <ul class="nav-links">
+    <!-- Header -->
+    <header class="site-header">
+        <div class="site-header-inner">
+            <button class="site-logo" onclick="goToPage('home')" aria-label="Maxfield Taylor home">
+                <svg viewBox="0 0 300 64" role="img" aria-label="Maxfield Taylor" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M4 62 V26 A22 22 0 0 1 48 26 V62 Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
+                        <text x="26" y="44" text-anchor="middle" font-family="Georgia, serif" font-size="19" fill="currentColor" letter-spacing="1">MT</text>
+                        <text x="62" y="31" font-family="Georgia, serif" font-size="16" letter-spacing="3" fill="currentColor">MAXFIELD TAYLOR</text>
+                        <line x1="62" y1="39" x2="170" y2="39" stroke="currentColor" stroke-width="0.8"/>
+                        <text x="62" y="53" font-family="Helvetica, Arial, sans-serif" font-size="8.5" letter-spacing="3.2" fill="currentColor">CURATED LUXURY</text>
+                    </svg>
+            </button>
+            <ul class="site-menu">
                 <li><button onclick="goToPage('home')">Home</button></li>
                 <li><button onclick="goToPage('about')">About</button></li>
                 <li><button onclick="goToPage('collections')">Collections</button></li>
                 <li><button onclick="goToPage('contact')">Contact</button></li>
             </ul>
-            <button class="mobile-menu-toggle">☰</button>
+            <button class="menu-toggle" onclick="openMenu()" aria-label="Open menu">Menu</button>
         </div>
-    </nav>
+    </header>
+
+    <div class="menu-overlay" id="menuOverlay">
+        <button class="menu-close" onclick="closeMenu()">Close</button>
+        <button onclick="goToPage('home')">Home</button>
+        <button onclick="goToPage('about')">About</button>
+        <button onclick="goToPage('collections')">Collections</button>
+        <button onclick="goToPage('contact')">Contact</button>
+    </div>
 
     <!-- HOME PAGE -->
     <div id="home" class="section active">
-        <!-- Hero -->
-        <div class="hero">
-            <div class="hero-content">
-                <h1>Curated Luxury</h1>
-                <p>Bespoke furnishings, fine lighting, and artisanal home design for residential and hospitality markets</p>
-                <button class="btn" onclick="goToPage('collections')">Explore Collections</button>
+        <!-- Hero collage -->
+        <section class="hero-stage" aria-label="Featured work">
+            <div class="collage-row "><img src="/images/6.png" alt="" loading="lazy"><img src="/images/C3-CDA-FB-X0101.jpg" alt="" loading="lazy"><img src="/images/PikeLamp.png" alt="" loading="lazy"><img src="/images/EO-COL-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_046_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/sicis_page-030.jpg" alt="" loading="lazy"><img src="/images/leone_page-03.jpg" alt="" loading="lazy"><img src="/images/starry-000.jpg" alt="" loading="lazy"><img src="/images/67.png" alt="" loading="lazy"><img src="/images/6.png" alt="" loading="lazy"><img src="/images/C3-CDA-FB-X0101.jpg" alt="" loading="lazy"><img src="/images/PikeLamp.png" alt="" loading="lazy"><img src="/images/EO-COL-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_046_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/sicis_page-030.jpg" alt="" loading="lazy"><img src="/images/leone_page-03.jpg" alt="" loading="lazy"><img src="/images/starry-000.jpg" alt="" loading="lazy"><img src="/images/67.png" alt="" loading="lazy"></div>
+            <div class="collage-row reverse tall"><img src="/images/RM10-101TX3_3.jpg" alt="" loading="lazy"><img src="/images/CK-FIL-CA-R0101.jpg" alt="" loading="lazy"><img src="/images/1040-250-R-S-1_jpg.webp" alt="" loading="lazy"><img src="/images/Yoyo.png" alt="" loading="lazy"><img src="/images/sicis_page-032.jpg" alt="" loading="lazy"><img src="/images/CK-NOC-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/woodstock-1819-45-hero.jpg" alt="" loading="lazy"><img src="/images/leone_touch-25.jpg" alt="" loading="lazy"><img src="/images/EO-SEE-MF-R0106.jpg" alt="" loading="lazy"><img src="/images/RM10-101TX3_3.jpg" alt="" loading="lazy"><img src="/images/CK-FIL-CA-R0101.jpg" alt="" loading="lazy"><img src="/images/1040-250-R-S-1_jpg.webp" alt="" loading="lazy"><img src="/images/Yoyo.png" alt="" loading="lazy"><img src="/images/sicis_page-032.jpg" alt="" loading="lazy"><img src="/images/CK-NOC-CM-R0101.jpg" alt="" loading="lazy"><img src="/images/woodstock-1819-45-hero.jpg" alt="" loading="lazy"><img src="/images/leone_touch-25.jpg" alt="" loading="lazy"><img src="/images/EO-SEE-MF-R0106.jpg" alt="" loading="lazy"></div>
+            <div class="collage-row short"><img src="/images/danville-1948-70-feature.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_049_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/PS-PHO-BM-X0101.jpg" alt="" loading="lazy"><img src="/images/touch-000.jpg" alt="" loading="lazy"><img src="/images/sicis_page-033.jpg" alt="" loading="lazy"><img src="/images/Vertex_Table.png" alt="" loading="lazy"><img src="/images/leone_starry-22.jpg" alt="" loading="lazy"><img src="/images/starry-001.jpg" alt="" loading="lazy"><img src="/images/leone_page-05.jpg" alt="" loading="lazy"><img src="/images/danville-1948-70-feature.jpg" alt="" loading="lazy"><img src="/images/Lunar_Lamp_-_049_-_Series_1-1_jpg.webp" alt="" loading="lazy"><img src="/images/PS-PHO-BM-X0101.jpg" alt="" loading="lazy"><img src="/images/touch-000.jpg" alt="" loading="lazy"><img src="/images/sicis_page-033.jpg" alt="" loading="lazy"><img src="/images/Vertex_Table.png" alt="" loading="lazy"><img src="/images/leone_starry-22.jpg" alt="" loading="lazy"><img src="/images/starry-001.jpg" alt="" loading="lazy"><img src="/images/leone_page-05.jpg" alt="" loading="lazy"></div>
+            <div class="hero-overlay">
+                <div class="hero-overlay-card">
+                    <h1>Curated Luxury</h1>
+                    <p>Bespoke furnishings, fine lighting, and artisanal home design for residential and hospitality markets</p>
+                    <button class="btn" onclick="goToPage('collections')">Explore Collections</button>
+                </div>
             </div>
-        </div>
+        </section>
 
         <!-- About Preview -->
         <div class="section-full">
@@ -1353,7 +1413,10 @@
     </footer>
 
     <script>
+function openMenu() { document.getElementById('menuOverlay').classList.add('open'); }
+        function closeMenu() { document.getElementById('menuOverlay').classList.remove('open'); }
         function goToPage(pageId) {
+            closeMenu();
             // Hide all sections
             const sections = document.querySelectorAll('.section');
             sections.forEach(section => {
