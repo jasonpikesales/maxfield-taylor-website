@@ -687,7 +687,7 @@
 #line-level57 .product-line-hero>div{grid-column:1/-1}
 #line-level57 a.gallery-item{text-decoration:none;color:inherit}#line-level57 a.gallery-item:hover .rug-card-title{text-decoration:none}
 #line-novus .product-line-hero>div{grid-column:1/-1}
-.novus-strip{overflow:hidden;width:100%;height:420px;margin-top:1.5rem}.novus-strip-track{display:flex;width:max-content;height:100%;animation:novus-scroll 70s linear infinite}.novus-strip-track img{height:100%;width:auto;display:block;flex:none;margin-right:8px}@keyframes novus-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.novus-strip{overflow:hidden;width:100%;height:420px;margin-top:1.5rem}.novus-strip-track{display:flex;width:max-content;height:100%;animation:novus-scroll 70s linear infinite;animation-play-state:paused}.novus-strip.is-ready .novus-strip-track{animation-play-state:running}.novus-strip-track img{height:100%;width:auto;display:block;flex:none;margin-right:8px}@keyframes novus-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 #line-novus .gallery{margin-top:0;padding-top:0;padding-bottom:0;margin-bottom:0}#line-novus a.gallery-item{text-decoration:none;color:inherit}
 #line-novus .gallery-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:.8rem}#line-novus .gallery-item img{aspect-ratio:1/1}#line-novus .gallery-item .rug-card-title{font-size:.72rem;margin:.3rem 0 0}
 #line-novus .gallery-item{position:relative}#line-novus .gallery-item .pattern-hover{position:absolute;left:0;top:0;width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;opacity:0;transition:opacity .4s ease}#line-novus .gallery-item:hover .pattern-hover,#line-novus .gallery-item:focus-within .pattern-hover{opacity:1}
@@ -1706,5 +1706,6 @@ function openMenu() { document.getElementById('menuOverlay').classList.add('open
         // In production, you would duplicate the product line section for each collection,
         // updating the IDs, titles, descriptions, and imagery for each line.
     </script>
+<script>(function(){var s=document.querySelector(".novus-strip");if(!s)return;var imgs=[].slice.call(s.querySelectorAll("img"));var ps=imgs.map(function(i){return i.complete?Promise.resolve():(i.decode?i.decode().catch(function(){}):new Promise(function(r){i.onload=i.onerror=r;}));});Promise.all(ps).then(function(){s.classList.add("is-ready");});})();</script>
 </body>
 </html>
