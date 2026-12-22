@@ -629,8 +629,9 @@
     
         /* ---- Home collage ---- */
         .hero-stage { position: relative; background: var(--cream); padding: 1.5rem 0; overflow: hidden; }
-        .collage-row { display: flex; gap: 14px; width: max-content; margin-bottom: 14px; animation: collage-left 90s linear infinite; }
-        .collage-row.reverse { animation-name: collage-right; }
+        .collage-row { display: flex; gap: 14px; width: max-content; margin-bottom: 14px; will-change: transform; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+        .collage-row.dragging { cursor: grabbing; }
+        
         .collage-row img { display: block; width: 280px; height: 280px; object-fit: cover; }
         .collage-row.tall img { height: 320px; }
         .collage-row.short img { height: 180px; }
@@ -1723,6 +1724,25 @@ s.addEventListener("wheel",function(e){if(Math.abs(e.deltaX)>Math.abs(e.deltaY))
 window.addEventListener("resize",measure);
 var ps=imgs.map(function(i){return i.complete?Promise.resolve():(i.decode?i.decode().catch(function(){}):new Promise(function(r){i.onload=i.onerror=r;}));});
 Promise.all(ps).then(function(){measure();ready=true;});
+requestAnimationFrame(frame);})();</script>
+<script>(function(){var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;var rows=[].slice.call(document.querySelectorAll(".hero-stage .collage-row"));
+rows.forEach(function(r){var dir=r.classList.contains("reverse")?1:-1;var st={off:0,half:0,speed:0,drag:null,moved:false,ready:false};
+function measure(){st.half=r.scrollWidth/2;st.speed=st.half/90;}
+function norm(){if(st.half>0){st.off=((st.off%st.half)-st.half)%st.half;}}
+function apply(){r.style.transform="translate3d("+st.off+"px,0,0)";}
+st.frame=function(dt){if(!st.half&&r.scrollWidth>0)measure();if(st.ready&&!st.drag&&!reduce){st.off+=dir*st.speed*dt;norm();apply();}};
+r.addEventListener("pointerdown",function(e){if(e.pointerType==="mouse"&&e.button!==0)return;st.drag={x:e.clientX,o:st.off};st.moved=false;try{r.setPointerCapture(e.pointerId);}catch(err){}r.classList.add("dragging");});
+r.addEventListener("pointermove",function(e){if(!st.drag)return;var dx=e.clientX-st.drag.x;if(Math.abs(dx)>5)st.moved=true;if(st.moved){st.off=st.drag.o+dx;norm();apply();}});
+function end(){st.drag=null;r.classList.remove("dragging");}
+r.addEventListener("pointerup",end);r.addEventListener("pointercancel",end);
+r.addEventListener("click",function(e){if(st.moved){e.stopPropagation();e.preventDefault();st.moved=false;}},true);
+r.addEventListener("dragstart",function(e){e.preventDefault();});
+r.addEventListener("wheel",function(e){if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.preventDefault();st.off-=e.deltaX;norm();apply();}},{passive:false});
+window.addEventListener("resize",measure);
+var ps=[].slice.call(r.querySelectorAll("img")).map(function(i){return i.complete?Promise.resolve():(i.decode?i.decode().catch(function(){}):new Promise(function(res){i.onload=i.onerror=res;}));});
+Promise.all(ps).then(function(){measure();st.ready=true;});
+r._st=st;});
+var last=0;function frame(ts){if(!last)last=ts;var dt=Math.min((ts-last)/1000,0.1);last=ts;rows.forEach(function(r){r._st.frame(dt);});requestAnimationFrame(frame);}
 requestAnimationFrame(frame);})();</script>
 </body>
 </html>
